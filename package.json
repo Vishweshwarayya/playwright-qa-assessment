@@ -1,0 +1,28 @@
+{
+  "name": "playwright-qa-assessment",
+  "version": "1.0.0",
+  "description": "Playwright QA Pre-Interview Assessment with TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headless": "npx playwright test --project=chromium --headed=false",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "install:browsers": "npx playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "qa",
+    "testing"
+  ],
+  "author": "QA Assessment",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
